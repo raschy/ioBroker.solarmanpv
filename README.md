@@ -105,7 +105,7 @@ this does not work reliably. Therefore, this was rolled back in version 0.7.3.
 
 MIT License
 
-Copyright (c) 2022-2026 raschy <raschy@gmx.de>
+Copyright (c) 2022-2027 raschy <raschy@gmx.de>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
